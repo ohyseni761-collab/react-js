@@ -1,0 +1,11 @@
+.users{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.user{
+    width: 45%;
+    display: flex;
+    border: 1px solid grey;
+    padding: 20px;
+}
